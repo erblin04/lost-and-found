@@ -1,0 +1,38 @@
+item_code,type,description,category,location,date,color,language,source,difficulty,brand,hidden_details,flags,same_author
+AB-01-la31672,lost,"E humba kuleten me lekure ngjyr te gjelber, aty me shkruan emri im Lorik Alimi me shkronja ngjyre te verdh",Wallet,Classroom / Lecture hall 2.09,2026-11-04,Green,sq,real,real,,Id ime e universitetit eshte aty,,yes
+JA-01,lost,i humba ndegjuset e mia apple me mbrojtede ngjyr te gjelbert,Headphones / Earbuds,Library,2026-11-03,Green,sq,real,real,Apple,ndegjusja e dajthte seshte brenda,,yes
+ED-01,lost,E kam humbur kuleten ngjyr te zez diku ne parking,Wallet,Parking,2026-11-06,Black,sq,real,real,Nike,Kartela id e universitetit esht mbrenda,,yes
+AI-01,lost,e humba celsin e makines ne klasen 2.10 celsat jan te markes mercedea,Keys,Classroom / Lecture hall 2.10,2026-11-10,Gray,sq,real,real,Mercedes,eka pas nje loder te vogel qe duken sikur person e vendosur ne celsa,,yes
+JA-01,found,i found the headphones apple green on library,Headphones / Earbuds,Library,2026-11-03,Green,en,real,real,Apple,it was just one headphone inside,,yes
+AB-01-la31672,found,"I found a green wallet under a table, classroom 2.09",Wallet,Classroom / Lecture hall 2.09,2026-11-11,Green,en,real,real,,"There is a name written there Lorik Alimi in yellow color, there is a university id card",date after submission (2026-11-10),yes
+ED-01,found,I found a wallet,Wallet,Parking,2026-11-10,Black,en,real,real,Nike,Student id is inside,,yes
+JA-02,lost,i lost my laptop in classroom 1.16 its white HP,Laptop,Computer lab 1.16,2026-11-05,White,en,real,real,HP,it has a sticker on the keyboard,,yes
+JA-02,found,I found the HP white laptop,Laptop,Computer lab 1.16,2026-11-06,White,en,real,real,HP,i saw the sticker on the keyboard,,yes
+AI-01,found,i gjeta disa celsa te mercedesit,Keys,Classroom / Lecture hall 2.10,2026-11-12,Gray,sq,real,real,Mercedes,kishte nje loder ne forme njeriu tek celsat,date after submission (2026-11-10),yes
+SA-06,lost,I lost my white Nike water bottle,Water bottle,Library,2026-11-10,White,en,real,real,Nike,It has a sticker with starts,,yes
+EL-01,lost,"Kam humbur çelesat, ne librari, kane figura te ndryshme me ngjyre pink dhe gold",Keys,Library,2026-11-03,Pink,sq,real,real,Alanya,E ka ni kali te ujit,,yes
+EL-01,found,Kam gjetur celesa ne librari kan ngjyre gold edhe pink dhe ka disa figura interesant,Keys,Library,2026-11-10,Pink,sq,real,real,Alanya,,,yes
+AB-01-ji31873,lost,"I lost my black Sony headphones, last time i had them i was in the library",Headphones / Earbuds,Library,2026-11-09,Black,en,real,real,Sony,It has a red detail on the headphones,,yes
+AB-01-ji31873,found,I found black sony headphones at the cafeteria table,Headphones / Earbuds,Cafeteria,2026-11-09,Black,en,real,real,Sony,,,yes
+FJ-01,lost,Me ka humbur adapteri i laptopit dje ne bibliotek,Charger / Cable,Library,2026-11-09,Black,sq,real,real,Lenovo,E ka te ngjitur nje sticker te kuq,,yes
+FJ-01,found,Nje adapter i llaptopit,Charger / Cable,Library,2026-11-10,Black,sq,real,real,Lenovo,,,yes
+LA-01,lost,"Mka hup ni Apple charger nkorridor, fast charge lightning old type of Iphone charger",Charger / Cable,Hallway / Stairs,2026-11-10,White,sq,real,real,Apple,A word on the top of the charging tip is written in black,,yes
+LA-01,found,"I found an Apple charger old type,usb c to old iphone type",Charger / Cable,Hallway / Stairs,2026-11-11,White,en,real,real,Apple,,date after submission (2026-11-10),yes
+EL-02,lost,"I lost my phone yesterday, its a samsung and has a clear phonecase",Phone,Classroom / Lecture hall 2.04,2026-11-09,Black,en,real,real,Samsung,Pjesa e pasme eshte e thyer,,yes
+LA-02,lost,"Mkan hup qelsat e kerrit ngjyra pink, tipi i celsave te kerrit opel",Keys,Cafeteria,2026-11-10,Pink,sq,real,real,Opel,E ka shenjen e verdh topelit,,yes
+EL-02,found,Kam gjetur nje telefon ne librari duket se eshte samsung,Phone,Library,2026-11-10,Black,sq,real,real,Samsung,,,yes
+LA-02,found,"I found some keys,pink colored opel with a yellow logo of opel",Keys,Cafeteria,2026-11-18,Pink,en,real,real,Opel,,date after submission (2026-11-10),yes
+EL-03,lost,"Ive lost my earbuds, i think while i was walking down the stairs",Headphones / Earbuds,Hallway / Stairs,2026-11-02,Gray,en,real,real,Onebuds Plus,"They are in a protective case, grey color and they have a hook to clip it in my backpack",,yes
+EL-03,found,"Ive found some headphones, they are grey and have a case on them",Headphones / Earbuds,Student services,2026-11-09,Gray,en,real,real,,,,yes
+IJ-01,lost,E humba portofolin eshte me ngjyre te zeze dhe nje logo te vogel anash,Wallet,Student services,2026-11-10,Black,sq,real,real,Tommy Hilfiger,Ekamnje fotografi te gjithe shoket kur kemi qene ne Ulqin.,,yes
+IJ-02,found,Syze te zeza por jane edhe me dioptri,Glasses,Outside area,2026-11-07,Black,sq,real,real,Lamborghini,,,yes
+IJ-01,found,Kam gjetur nje kulete ngjyre te zeze ka nje shenje anash,Wallet,Student services,2026-11-10,Black,sq,real,real,Tommy Hilfiger,,,yes
+AS-01,lost,"E kam humbur llaptopin ne klasen 2.08,eshte ngjyr te zez.Ka nje stiker mbrapa eshte ngjyr te kuqe poashtu ka qen dhe karikuesi me te.",Laptop,Classroom / Lecture hall 2.08,2026-11-10,Black,sq,real,real,Asus,,no hidden details,yes
+AS-01,found,i found a black Asus laptop with a charger,Laptop,Classroom / Lecture hall 2.08,2026-11-11,Black,en,real,real,Asus,,date after submission (2026-11-10),yes
+SA-06,found,E gjeta te klasa mbi banke,Water bottle,Classroom / Lecture hall 2.04,2026-11-11,White,sq,real,real,Nike,,,yes
+FL-01,lost,"E kam humbur ombrellen time te biblioteka, eshte e vogel, ka ngjyre te gjelbert dhe ka nje drite ne fund te saj.",Umbrella,Library,2026-11-09,Green,sq,real,real,,Ka drite ne fund te ombrelles.,,yes
+FL-01,found,"Gjeta nje ombrelle afer deres kryesore te bibliotekes, eshte me ngjyre te gjelbert.",Umbrella,Library,2026-11-11,Green,sq,real,real,,,,yes
+FL-02,lost,"I lost my charger, i don’t know where. It has a little charm with green turtle.",Charger / Cable,Classroom / Lecture hall,2026-11-10,White,en,real,real,Apple,It has a mini green turtle charm.,,yes
+FL-02,found,Gjeta nje adapter telefoni ne klasen 2.04. Ka nje charm te vogel ngjyre te gjelbert.,Charger / Cable,Classroom / Lecture hall 2.04,2026-11-11,White,sq,real,real,Apple,,,yes
+FL-03,lost,"I have lost my scarf, i don’t know whret it fell of. It is beige color with mini white stripes.",Jacket / Clothing,Other,2026-11-07,Beige,en,real,real,Zara,,no hidden details,yes
+FL-03,found,Kam gjetur nje shall tek shkallet. Eshte ngjyr bezh dhe ka disa vija te bardha.,Jacket / Clothing,Hallway / Stairs,2026-11-11,Beige,sq,real,real,,,,yes

@@ -1,0 +1,424 @@
+item_code,type,description,category,location,date,color,language,source,difficulty,brand,hidden_details
+SY-001,lost,"E humba telefonin iphone 14 me kapak te zi, ne klasen 2.07",Phone,Classroom / Lecture hall 2.07,2026-11-03,Black,sq,synthetic,easy,Apple,Ne ekran ka nje foto te qenit tim
+SY-001,found,Gjeta nje iphone me kapak te zi ne banke ne klasen 2.07,Phone,Classroom / Lecture hall 2.07,2026-11-03,Black,sq,synthetic,easy,Apple,Ekrani ka foto te nje qeni
+SY-002,lost,"i lost my black jbl earbuds in the library, case is black too",Headphones / Earbuds,Library,2026-11-04,Black,en,synthetic,easy,JBL,left earbud has a small scratch
+SY-002,found,found black JBL earbuds with case on a library table,Headphones / Earbuds,Library,2026-11-04,Black,en,synthetic,easy,JBL,one earbud is scratched
+SY-003,lost,"Kam humbur kuleten e kaftë Tommy, ishte ne kafiteri",Wallet,Cafeteria,2026-11-05,Brown,sq,synthetic,easy,Tommy Hilfiger,Brenda kam leternjoftimin dhe 500 denare
+SY-003,found,Kam gjetur nje kulete kafe Tommy Hilfiger ne kafiteri,Wallet,Cafeteria,2026-11-05,Brown,sq,synthetic,easy,Tommy Hilfiger,Ka para brenda
+SY-004,lost,"Lost my car keys, VW key with a blue keychain, class 2.11",Keys,Classroom / Lecture hall 2.11,2026-11-05,Silver,en,synthetic,easy,Volkswagen,keychain says Struga 2024
+SY-004,found,Found VW car keys with blue keychain in 2.11,Keys,Classroom / Lecture hall 2.11,2026-11-05,Silver,en,synthetic,easy,Volkswagen,keychain has some text on it
+SY-005,lost,"I lost my grey Dell laptop in lab 1.17, it has a crack on the corner",Laptop,Computer lab 1.17,2026-11-06,Gray,en,synthetic,easy,Dell,password hint is my cats name
+SY-005,found,"Gjeta nje laptop Dell gri ne labin 1.17, ka nje te plasur ne cep",Laptop,Computer lab 1.17,2026-11-06,Gray,sq,synthetic,easy,Dell,Cepi eshte i plasur
+SY-006,lost,Me ka hup shishja e ujit Stanley jeshile ne biblioteke,Water bottle,Library,2026-11-06,Green,sq,synthetic,easy,Stanley,Ka nje stiker me flamur shqiptar
+SY-006,found,Gjeta nje shishe uji Stanley ngjyre jeshile ne biblioteke,Water bottle,Library,2026-11-06,Green,sq,synthetic,easy,Stanley,Ka stiker me flamur
+SY-007,lost,"lost my student card, SEEU id, near student services",Student ID / Card,Student services,2026-11-07,White,en,synthetic,easy,,student number starts with 31
+SY-007,found,found a SEEU student id card at student services desk,Student ID / Card,Student services,2026-11-07,White,en,synthetic,easy,,has a photo of a girl with glasses
+SY-008,lost,E kam humbur ombrellen e zeze te madhe ne hyrje,Umbrella,Hallway / Stairs,2026-11-07,Black,sq,synthetic,easy,,Doreza eshte prej druri
+SY-008,found,I found a big black umbrella near the entrance,Umbrella,Hallway / Stairs,2026-11-07,Black,en,synthetic,easy,,wooden handle
+SY-009,lost,"I lost my blue North Face backpack in 2.13, has a laptop sleeve",Bag / Backpack,Classroom / Lecture hall 2.13,2026-11-09,Blue,en,synthetic,easy,The North Face,inside there is a math notebook with my name
+SY-009,found,blue north face backpack left in class 2.13,Bag / Backpack,Classroom / Lecture hall 2.13,2026-11-09,Blue,en,synthetic,easy,The North Face,notebooks inside
+SY-010,lost,"Mka hup karikuesi i laptopit Lenovo, i zi, ne klasen 2.05",Charger / Cable,Classroom / Lecture hall 2.05,2026-11-09,Black,sq,synthetic,easy,Lenovo,Kablli eshte i lidhur me nje shirit te bardhe
+SY-010,found,Gjeta karikues Lenovo per laptop ne 2.05,Charger / Cable,Classroom / Lecture hall 2.05,2026-11-09,Black,sq,synthetic,easy,Lenovo,ka nje shirit te bardhe
+SY-011,lost,"i lost my glasses, black frame Ray-Ban, in a brown case",Glasses,Library,2026-11-10,Black,en,synthetic,easy,Ray-Ban,lenses are for reading +1.5
+SY-011,found,found ray ban glasses in a brown case in the library,Glasses,Library,2026-11-10,Black,en,synthetic,easy,Ray-Ban,they are prescription glasses
+SY-012,lost,Kam humbur oren Casio te zeze ne laborator 2.04,Jewelry / Watch,Computer lab 2.04,2026-11-10,Black,sq,synthetic,easy,Casio,Rripi eshte i grisur pak
+SY-012,found,Found a black Casio watch in lab 2.04,Jewelry / Watch,Computer lab 2.04,2026-11-10,Black,en,synthetic,easy,Casio,strap is a bit damaged
+SY-013,lost,"I lost my white Samsung buds in the cafeteria, white case",Headphones / Earbuds,Cafeteria,2026-11-11,White,en,synthetic,easy,Samsung,case has a pink cover
+SY-013,found,white samsung galaxy buds found at cafeteria,Headphones / Earbuds,Cafeteria,2026-11-11,White,en,synthetic,easy,Samsung,pink cover on case
+SY-014,lost,"E humba xhaketen e zeze Nike ne klasen 2.09, ka kapuc",Jacket / Clothing,Classroom / Lecture hall 2.09,2026-11-11,Black,sq,synthetic,easy,Nike,Ne xhep ka nje cokollate
+SY-014,found,Gjeta nje xhakete te zeze Nike me kapuc ne 2.09,Jacket / Clothing,Classroom / Lecture hall 2.09,2026-11-11,Black,sq,synthetic,easy,Nike,ka dicka ne xhep
+SY-015,lost,"Lost my red Xiaomi phone in the lecture hall, red case with card holder",Phone,Classroom / Lecture hall,2026-11-12,Red,en,synthetic,easy,Xiaomi,bus card is in the case
+SY-015,found,Gjeta nje telefon Xiaomi me kapak te kuq ne amfiteater,Phone,Classroom / Lecture hall,2026-11-12,Red,sq,synthetic,easy,Xiaomi,Ka nje kartele ne kapak
+SY-016,lost,"kam humbur celsat e shtepise, 3 celsa me nje varese futbolli",Keys,Hallway / Stairs,2026-11-12,Silver,sq,synthetic,easy,,Varesja ka logon e Barcelones
+SY-016,found,Gjeta 3 celsa me varese topi futbolli te shkallet,Keys,Hallway / Stairs,2026-11-12,Silver,sq,synthetic,easy,,varesja e nje klubi futbolli
+SY-017,lost,i lost my pink hydro flask in class 2.15,Water bottle,Classroom / Lecture hall 2.15,2026-11-13,Pink,en,synthetic,easy,Hydro Flask,there is a dent on the bottom
+SY-017,found,pink Hydro Flask bottle found in 2.15,Water bottle,Classroom / Lecture hall 2.15,2026-11-13,Pink,en,synthetic,easy,Hydro Flask,small dent at the bottom
+SY-018,lost,E kam humbur laptopin MacBook Air gri ne biblioteke,Laptop,Library,2026-11-13,Gray,sq,synthetic,easy,Apple,Ka stiker NASA mbrapa
+SY-018,found,I found a grey MacBook Air in the library,Laptop,Library,2026-11-13,Gray,en,synthetic,easy,Apple,NASA sticker on the back
+SY-019,lost,"lost black leather wallet in class 2.06, Guess brand",Wallet,Classroom / Lecture hall 2.06,2026-11-14,Black,en,synthetic,easy,Guess,there is a photo of my grandmother inside
+SY-019,found,Found a black Guess wallet under a chair in 2.06,Wallet,Classroom / Lecture hall 2.06,2026-11-14,Black,en,synthetic,easy,Guess,has a family photo inside
+SY-020,lost,Me ka hup kabelli usb c i bardh me adapter Samsung ne labin 1.16,Charger / Cable,Computer lab 1.16,2026-11-16,White,sq,synthetic,easy,Samsung,Adapteri ka nje njolle boje blu
+SY-020,found,Gjeta adapter Samsung me kabell te bardhe ne labin 1.16,Charger / Cable,Computer lab 1.16,2026-11-16,White,sq,synthetic,easy,Samsung,ka nje njolle blu
+SY-021,lost,I lost my beige scarf with brown stripes in class 2.12,Jacket / Clothing,Classroom / Lecture hall 2.12,2026-11-16,Beige,en,synthetic,easy,,it smells like vanilla perfume
+SY-021,found,Kam gjetur nje shall bezh me vija kafe ne klasen 2.12,Jacket / Clothing,Classroom / Lecture hall 2.12,2026-11-16,Beige,sq,synthetic,easy,,
+SY-022,lost,"E humba byzylykun e argjendte ne biblioteke, ka zemra te vogla",Jewelry / Watch,Library,2026-11-17,Silver,sq,synthetic,easy,Pandora,Ka nje hajmali me shkronjen E
+SY-022,found,Gjeta nje byzylyk argjendi me zemra ne biblioteke,Jewelry / Watch,Library,2026-11-17,Silver,sq,synthetic,easy,Pandora,ka nje hajmali me shkronje
+SY-023,lost,"i lost my airpods pro in 2.10, the case has a black silicone cover",Headphones / Earbuds,Classroom / Lecture hall 2.10,2026-11-17,White,en,synthetic,easy,Apple,case is engraved with initials D.K.
+SY-023,found,found airpods pro with black cover in class 2.10,Headphones / Earbuds,Classroom / Lecture hall 2.10,2026-11-17,White,en,synthetic,easy,Apple,something is engraved on the case
+SY-024,lost,Kam humbur canten e shpines Adidas te zeze ne kafiteri,Bag / Backpack,Cafeteria,2026-11-18,Black,sq,synthetic,easy,Adidas,Brenda eshte nje laptop dhe nje termos
+SY-024,found,Found a black Adidas backpack at the cafeteria,Bag / Backpack,Cafeteria,2026-11-18,Black,en,synthetic,easy,Adidas,"it's heavy, something like a laptop inside"
+SY-025,lost,"I lost my bank card, a blue NLB card, at the student services",Student ID / Card,Student services,2026-11-18,Blue,en,synthetic,easy,NLB,card ends with 4 digits 7731
+SY-025,found,found a blue NLB bank card on the counter at student services,Student ID / Card,Student services,2026-11-18,Blue,en,synthetic,easy,NLB,
+SY-026,lost,Mka hup telefoni Samsung A54 ngjyr vjollce ne klasen 2.14,Phone,Classroom / Lecture hall 2.14,2026-11-19,Purple,sq,synthetic,easy,Samsung,Ekrani ka nje te plasur ne cep lart
+SY-026,found,Gjeta telefon Samsung vjollce ne 2.14,Phone,Classroom / Lecture hall 2.14,2026-11-19,Purple,sq,synthetic,easy,Samsung,ekrani i plasur lart
+SY-027,lost,Lost my small transparent umbrella in the library,Umbrella,Library,2026-11-19,Transparent,en,synthetic,easy,,one spoke is bent
+SY-027,found,Gjeta nje ombrelle transparente te vogel ne biblioteke,Umbrella,Library,2026-11-19,Transparent,sq,synthetic,easy,,nje teli eshte i shtrembur
+SY-028,lost,E humba syzet e diellit te zeza Prada ne parking,Glasses,Parking,2026-11-20,Black,sq,synthetic,easy,Prada,Jane ne nje kuti te bardhe
+SY-028,found,Found black Prada sunglasses in white case at the parking,Glasses,Parking,2026-11-20,Black,en,synthetic,easy,Prada,white case
+SY-029,lost,"i lost my keys in class 2.16, there is a small teddy bear keychain",Keys,Classroom / Lecture hall 2.16,2026-11-20,Brown,en,synthetic,easy,,one key is painted red
+SY-029,found,found keys with a teddy bear keychain in 2.16,Keys,Classroom / Lecture hall 2.16,2026-11-20,Brown,en,synthetic,easy,,one key has red paint
+SY-030,lost,Kam humbur powerbank Xiaomi te bardhe ne labin 2.04,Charger / Cable,Computer lab 2.04,2026-11-21,White,sq,synthetic,easy,Xiaomi,Eshte 20000 mAh dhe ka stiker yll
+SY-030,found,Gjeta nje powerbank te bardhe Xiaomi ne laborator 2.04,Charger / Cable,Computer lab 2.04,2026-11-21,White,sq,synthetic,easy,Xiaomi,stiker yll
+SY-031,lost,I lost my green Puma hoodie in class 2.08,Jacket / Clothing,Classroom / Lecture hall 2.08,2026-11-23,Green,en,synthetic,easy,Puma,the left sleeve has a small hole
+SY-031,found,found a green puma hoodie left on a chair in 2.08,Jacket / Clothing,Classroom / Lecture hall 2.08,2026-11-23,Green,en,synthetic,easy,Puma,small hole on the sleeve
+SY-032,lost,"E kam humbur tabletin Samsung te zi ne biblioteke, me tastiere",Laptop,Library,2026-11-23,Black,sq,synthetic,easy,Samsung,Ne sfond eshte nje foto e detit
+SY-032,found,Found a black Samsung tablet with a keyboard cover in the library,Laptop,Library,2026-11-23,Black,en,synthetic,easy,Samsung,
+SY-033,lost,lost my grey Herschel backpack in the lecture hall,Bag / Backpack,Classroom / Lecture hall,2026-11-24,Gray,en,synthetic,easy,Herschel,there is a red pencil case inside
+SY-033,found,grey Herschel backpack found in the amphitheatre after class,Bag / Backpack,Classroom / Lecture hall,2026-11-24,Gray,en,synthetic,easy,Herschel,pencil case inside
+SY-034,lost,Kam humbur nje unaze ari ne tualetin e femrave kati 2,Jewelry / Watch,Hallway / Stairs,2026-11-24,Gold,sq,synthetic,easy,,Brenda ka te shkruar nje date
+SY-034,found,Gjeta nje unaze ari te lavamani ne tualetin e kati 2,Jewelry / Watch,Hallway / Stairs,2026-11-24,Gold,sq,synthetic,easy,,ka dicka te shkruar brenda
+SY-035,lost,I lost my white Nike cap in class 2.05,Jacket / Clothing,Classroom / Lecture hall 2.05,2026-11-25,White,en,synthetic,easy,Nike,inside there is my initial written with marker
+SY-035,found,Gjeta nje kapele te bardhe Nike ne 2.05,Jacket / Clothing,Classroom / Lecture hall 2.05,2026-11-25,White,sq,synthetic,easy,Nike,
+SY-036,lost,"Me ka hup telefoni iPhone 12 i bardh ne kafiteri, kapak me lule",Phone,Cafeteria,2026-11-25,White,sq,synthetic,easy,Apple,Wallpaper eshte nje foto me shoqen
+SY-036,found,Gjeta iphone te bardhe me kapak me lule ne kafiteri,Phone,Cafeteria,2026-11-25,White,sq,synthetic,easy,Apple,
+SY-037,lost,"i lost a black Sony headphones in lab 1.16, over ear",Headphones / Earbuds,Computer lab 1.16,2026-11-26,Black,en,synthetic,easy,Sony,right ear cushion is a bit torn
+SY-037,found,Found black Sony over-ear headphones in lab 1.16,Headphones / Earbuds,Computer lab 1.16,2026-11-26,Black,en,synthetic,easy,Sony,one cushion is torn
+SY-038,lost,E kam humbur kuleten e kuqe te vogel ne klasen 2.13,Wallet,Classroom / Lecture hall 2.13,2026-11-26,Red,sq,synthetic,easy,,Ka nje bilete autobusi dhe kartelen e bibliotekes
+SY-038,found,Found a small red wallet in 2.13,Wallet,Classroom / Lecture hall 2.13,2026-11-26,Red,en,synthetic,easy,,there is a bus ticket inside
+SY-039,lost,"i lost my thermos bottle, black Contigo, at the parking",Water bottle,Parking,2026-11-27,Black,en,synthetic,easy,Contigo,has coffee stains on the lid
+SY-039,found,found a black contigo thermos near the cars in parking,Water bottle,Parking,2026-11-27,Black,en,synthetic,easy,Contigo,
+SY-040,lost,Kam humbur nje cante dore kafe ne student services,Bag / Backpack,Student services,2026-11-27,Brown,sq,synthetic,easy,Michael Kors,Brenda ka nje buzekuq dhe celsat e makines
+SY-040,found,Gjeta nje cante dore kafe Michael Kors ne zyren e sherbimeve per studente,Bag / Backpack,Student services,2026-11-27,Brown,sq,synthetic,easy,Michael Kors,
+SY-041,lost,"I lost my backpack in class 2.07, it's dark blue with white zippers",Bag / Backpack,Classroom / Lecture hall 2.07,2026-11-03,Blue,en,synthetic,medium,Eastpak,there is a keychain of the Eiffel tower on it
+SY-041,found,Gjeta nje cante te kalter ne korridor te kati 2,Bag / Backpack,Hallway / Stairs,2026-11-04,Navy,sq,synthetic,medium,,ka nje varese ne zinxhir
+SY-042,lost,"mka hup telefoni, nje samsung i zi, diku ne librari",Phone,Library,2026-11-03,Black,sq,synthetic,medium,Samsung,Kapaku ka nje xhep per kartela
+SY-042,found,found a dark phone with a card pocket case near the library door,Phone,Library,2026-11-05,Black,en,synthetic,medium,,there is a card pocket on the back
+SY-043,lost,"Lost my earphones, the white ones with a cable, in lab 1.16",Headphones / Earbuds,Computer lab 1.16,2026-11-04,White,en,synthetic,medium,Apple,the cable is taped near the jack
+SY-043,found,found wired headphones in computer lab 1.17,Headphones / Earbuds,Computer lab 1.17,2026-11-05,White,en,synthetic,medium,,tape on the cable
+SY-044,lost,"E humba portofolin ngjyre kafe, eshte prej lekure",Wallet,Classroom / Lecture hall 2.11,2026-11-04,Brown,sq,synthetic,medium,,Ka nje fotografi te motres
+SY-044,found,I found a brown leather purse in the second floor hallway,Wallet,Hallway / Stairs,2026-11-06,Brown,en,synthetic,medium,,a photo inside
+SY-045,lost,"Kam humbur celsat e makines, Audi, kane nje varese te zeze",Keys,Cafeteria,2026-11-05,Black,sq,synthetic,medium,Audi,Varesja eshte prej lekure me germen A
+SY-045,found,found a car key with a leather keyring,Keys,Cafeteria,2026-11-07,Black,en,synthetic,medium,,letter on the keyring
+SY-046,lost,"i lost my charger for laptop, its a big black brick, HP",Charger / Cable,Classroom / Lecture hall 2.06,2026-11-05,Black,en,synthetic,medium,HP,cable is wrapped with a velcro strap
+SY-046,found,Gjeta nje karikues te madh te zi ne klasen 2.08,Charger / Cable,Classroom / Lecture hall 2.08,2026-11-06,Black,sq,synthetic,medium,,ka nje rrip velcro
+SY-047,lost,"E kam humbur xhaketen time, eshte gri me zinxhir",Jacket / Clothing,Library,2026-11-06,Gray,sq,synthetic,medium,Zara,Ne xhep ka kufje
+SY-047,found,"Found a grey zip-up jacket on a chair, library hall",Jacket / Clothing,Library,2026-11-08,Gray,en,synthetic,medium,Zara,earbuds in the pocket
+SY-048,lost,"lost my glasses somewhere on the second floor, thin gold frame",Glasses,Hallway / Stairs,2026-11-06,Gold,en,synthetic,medium,,left lens is thicker than the right
+SY-048,found,Kam gjetur syze me skelet te holle ne klasen 2.10,Glasses,Classroom / Lecture hall 2.10,2026-11-07,Gold,sq,synthetic,medium,,
+SY-049,lost,"Me ka hup shishja e ujit, e kalter metalike",Water bottle,Computer lab 2.04,2026-11-09,Blue,sq,synthetic,medium,,Ka emrin tim te gdhendur
+SY-049,found,found a metal blue bottle in class 2.05,Water bottle,Classroom / Lecture hall 2.05,2026-11-10,Blue,en,synthetic,medium,,there is a name engraved
+SY-050,lost,"I lost my tablet, iPad with a pencil, in the lecture hall",Laptop,Classroom / Lecture hall,2026-11-09,Gray,en,synthetic,medium,Apple,lock screen is a picture of mountains
+SY-050,found,Gjeta nje ipad me laps ne amfiteater pas ligjerates,Laptop,Classroom / Lecture hall,2026-11-11,Silver,sq,synthetic,medium,Apple,
+SY-051,lost,"kam humbur leternjoftimin dhe kartelen e studentit, jane bashke ne nje mbajtese",Student ID / Card,Cafeteria,2026-11-10,Black,sq,synthetic,medium,,Mbajtesja ka logon e SEEU
+SY-051,found,"found a card holder with an ID inside, cafeteria",Student ID / Card,Cafeteria,2026-11-10,Black,en,synthetic,medium,,some cards inside a black holder
+SY-052,lost,"lost my umbrella yesterday, it's foldable, dark red",Umbrella,Hallway / Stairs,2026-11-10,Red,en,synthetic,medium,,the cover is missing
+SY-052,found,Gjeta nje ombrelle te palosshme bordo te shkallet anesore,Umbrella,Hallway / Stairs,2026-11-12,Burgundy,sq,synthetic,medium,,
+SY-053,lost,"E humba oren, nje smart watch e zeze",Jewelry / Watch,Computer lab 1.17,2026-11-11,Black,sq,synthetic,medium,Huawei,Ekrani ka foto te familjes
+SY-053,found,found a black smartwatch next to a computer in the lab,Jewelry / Watch,Computer lab 1.16,2026-11-12,Black,en,synthetic,medium,,
+SY-054,lost,"i lost a grey sweater with a hood, nothing special",Jacket / Clothing,Classroom / Lecture hall 2.15,2026-11-11,Gray,en,synthetic,medium,H&M,there is a coffee stain on the front
+SY-054,found,found a hoodie grey on the floor in 2.16,Jacket / Clothing,Classroom / Lecture hall 2.16,2026-11-13,Gray,en,synthetic,medium,,has a stain
+SY-055,lost,Kam humbur kufjet bluetooth te bardha ne kafiteri,Headphones / Earbuds,Cafeteria,2026-11-12,White,sq,synthetic,medium,Xiaomi,Kutia ka nje te plasur anash
+SY-055,found,Found white wireless earbuds near the coffee machine,Headphones / Earbuds,Cafeteria,2026-11-14,White,en,synthetic,medium,,crack on the case
+SY-056,lost,"I lost my keys, there's a small torch and 2 keys",Keys,Parking,2026-11-12,Silver,en,synthetic,medium,,one key is for a bike lock
+SY-056,found,Gjeta disa celesa me nje elektrike te vogel jashte,Keys,Outside area,2026-11-13,Silver,sq,synthetic,medium,,nje celes i vogel
+SY-057,lost,"Mka hup canta e laptopit, e zeze, ne laborator",Bag / Backpack,Computer lab 2.04,2026-11-13,Black,sq,synthetic,medium,Dell,Brenda ka nje mouse te bardhe
+SY-057,found,found a laptop bag black in class 2.06,Bag / Backpack,Classroom / Lecture hall 2.06,2026-11-14,Black,en,synthetic,medium,,a mouse inside
+SY-058,lost,"lost my phone charger, usb-c cable, white, 2 meters long",Charger / Cable,Library,2026-11-13,White,en,synthetic,medium,,the end near the plug is bent
+SY-058,found,Gjeta nje kabell te gjate te bardhe tek prizat ne biblioteke,Charger / Cable,Library,2026-11-15,White,sq,synthetic,medium,,
+SY-059,lost,"E kam humbur telefonin tim, eshte nje Redmi blu",Phone,Classroom / Lecture hall 2.12,2026-11-16,Blue,sq,synthetic,medium,Xiaomi,Ka nje popsocket me nje mace
+SY-059,found,Gjeta telefon ngjyre blu me nje mbajtese mbrapa,Phone,Classroom / Lecture hall 2.13,2026-11-17,Blue,sq,synthetic,medium,,mbajtese ne forme mace
+SY-060,lost,"I lost my wallet, small, black, with a zipper",Wallet,Outside area,2026-11-16,Black,en,synthetic,medium,,there is a 100 euro note and a photo strip
+SY-060,found,Gjeta nje kulete te zeze me zinxhir para hyrjes,Wallet,Outside area,2026-11-17,Black,sq,synthetic,medium,,ka para brenda
+SY-061,lost,"Kam humbur syzet e mia, jane te zeza me xham te holle",Glasses,Library,2026-11-17,Black,sq,synthetic,medium,,Kutia ka emrin e optikes Optika Vizion
+SY-061,found,found eyeglasses in a case on a library desk,Glasses,Library,2026-11-19,Black,en,synthetic,medium,,case has the name of a shop
+SY-062,lost,lost a silver necklace with a small heart,Jewelry / Watch,Hallway / Stairs,2026-11-17,Silver,en,synthetic,medium,,the back of the heart has a letter M
+SY-062,found,Gjeta nje zinxhir argjendi ne korridor te kati 1,Jewelry / Watch,Hallway / Stairs,2026-11-18,Silver,sq,synthetic,medium,,ka nje zemer te vogel
+SY-063,lost,Me ka hup jakna e zeze e dimrit ne klasen 2.09,Jacket / Clothing,Classroom / Lecture hall 2.09,2026-11-18,Black,sq,synthetic,medium,The North Face,Ne xhep ka nje doreze te vetme
+SY-063,found,black winter coat found in class 2.10,Jacket / Clothing,Classroom / Lecture hall 2.10,2026-11-19,Black,en,synthetic,medium,The North Face,one glove in the pocket
+SY-064,lost,"i lost my water bottle, plastic, purple, with time markings",Water bottle,Classroom / Lecture hall 2.14,2026-11-18,Purple,en,synthetic,medium,,"the lid is a different color, pink"
+SY-064,found,Gjeta nje shishe plastike vjollce ne 2.14,Water bottle,Classroom / Lecture hall 2.14,2026-11-20,Purple,sq,synthetic,medium,,kapaku eshte roze
+SY-065,lost,"E humba laptopin Lenovo, ka nje stiker te madh me Pikachu",Laptop,Classroom / Lecture hall 2.05,2026-11-19,Black,sq,synthetic,medium,Lenovo,Tasti F eshte i hequr
+SY-065,found,I found a black laptop with stickers in classroom 2.07,Laptop,Classroom / Lecture hall 2.07,2026-11-20,Black,en,synthetic,medium,,one key is missing
+SY-066,lost,"lost my bus card and student card, both in a plastic cover",Student ID / Card,Hallway / Stairs,2026-11-20,Transparent,en,synthetic,medium,,there is a passport photo behind the cards
+SY-066,found,Kam gjetur kartela ne nje mbeshtjelles plastik te elevatori,Student ID / Card,Hallway / Stairs,2026-11-21,,sq,synthetic,medium,,
+SY-067,lost,Kam humbur kufjet e medha te bardha Beats,Headphones / Earbuds,Library,2026-11-20,White,sq,synthetic,medium,Beats,Ana e majte ka nje ngjites te vogel
+SY-067,found,found big white headphones in the library hall,Headphones / Earbuds,Library,2026-11-22,White,en,synthetic,medium,,
+SY-068,lost,"I lost a power bank, black, with a short cable attached",Charger / Cable,Cafeteria,2026-11-23,Black,en,synthetic,medium,Anker,"the cable is lightning, for iphone"
+SY-068,found,gjeta nje powerbank te zi me kabell te shkurter ne tavoline,Charger / Cable,Cafeteria,2026-11-24,Black,sq,synthetic,medium,,
+SY-069,lost,"E kam humbur ombrellen, e kalter e erret, me doreze plastike",Umbrella,Student services,2026-11-23,Navy,sq,synthetic,medium,,Doreza ka nje te plasur
+SY-069,found,found a navy umbrella next to the student services door,Umbrella,Student services,2026-11-25,Navy,en,synthetic,medium,,
+SY-070,lost,"I lost my keys, 4 keys on a ring with a bottle opener",Keys,Classroom / Lecture hall 2.11,2026-11-24,Silver,en,synthetic,medium,,there is a small blue tag with a number 12
+SY-070,found,Kam gjetur celesa me hapese shishesh ne klasen 2.11,Keys,Classroom / Lecture hall 2.11,2026-11-26,Silver,sq,synthetic,medium,,etiketa me numer
+SY-071,lost,"Mka hup canta e shpines roze, me disa libra brenda",Bag / Backpack,Library,2026-11-24,Pink,sq,synthetic,medium,,Ka nje varese me nje panda
+SY-071,found,"found a pink backpack with books, near library entrance",Bag / Backpack,Library,2026-11-25,Pink,en,synthetic,medium,,there is a little animal keychain
+SY-072,lost,"lost my phone, iphone 13, the case is transparent",Phone,Computer lab 1.17,2026-11-25,Transparent,en,synthetic,medium,Apple,there is a 200 denar note inside the case
+SY-072,found,Gjeta nje iphone me kapak transparent ne labin 1.16,Phone,Computer lab 1.16,2026-11-26,Blue,sq,synthetic,medium,Apple,ka para ne kapak
+SY-073,lost,"E humba kuleten, ka nje logo te vogel te arte",Wallet,Classroom / Lecture hall 2.16,2026-11-25,Black,sq,synthetic,medium,Calvin Klein,Ka nje kartele te palestres
+SY-073,found,I found a black wallet with a gold logo in 2.15,Wallet,Classroom / Lecture hall 2.15,2026-11-27,Black,en,synthetic,medium,Calvin Klein,gym card inside
+SY-074,lost,"i lost a blue scarf, knitted, long",Jacket / Clothing,Hallway / Stairs,2026-11-26,Blue,en,synthetic,medium,,"my grandma made it, there is a tag with a letter"
+SY-074,found,Gjeta nje shall te thurur te kalter te shkallet kryesore,Jacket / Clothing,Hallway / Stairs,2026-11-27,Blue,sq,synthetic,medium,,
+SY-075,lost,Kam humbur nje ore dore me rrip lekure kafe,Jewelry / Watch,Classroom / Lecture hall,2026-11-26,Brown,sq,synthetic,medium,Fossil,Mbrapa ka te gdhendur nje date
+SY-075,found,found a watch with a brown leather strap in the lecture hall,Jewelry / Watch,Classroom / Lecture hall,2026-11-28,Brown,en,synthetic,medium,,there is something engraved on the back
+SY-076,lost,"lost my black sunglasses, round shape",Glasses,Outside area,2026-11-27,Black,en,synthetic,medium,,there is a small scratch on the right lens
+SY-076,found,Gjeta syze dielli te rrumbullaketa ne parking,Glasses,Parking,2026-11-28,Black,sq,synthetic,medium,,xhami i djathte gervishtur
+SY-077,lost,"E kam humbur adapterin e telefonit, i bardh, i vogel",Charger / Cable,Classroom / Lecture hall 2.04,2026-11-09,White,sq,synthetic,medium,Apple,Ka nje vize me laps mbi te
+SY-077,found,found a small white phone adapter plugged in the wall in 2.05,Charger / Cable,Classroom / Lecture hall 2.05,2026-11-10,White,en,synthetic,medium,,
+SY-078,lost,"I lost my tote bag, beige canvas, with a print of a cat",Bag / Backpack,Cafeteria,2026-11-11,Beige,en,synthetic,medium,,inside there is a book about psychology
+SY-078,found,Kam gjetur nje cante pelhure bezh me nje mace te vizatuar,Bag / Backpack,Cafeteria,2026-11-12,Beige,sq,synthetic,medium,,ka nje liber brenda
+SY-079,lost,"Me ka hup telefoni, nje Huawei i zi, ne parking",Phone,Parking,2026-11-14,Black,sq,synthetic,medium,Huawei,Ka nje kapak me logon e Real Madrid
+SY-079,found,found a black phone on the ground outside near the cars,Phone,Outside area,2026-11-14,Black,en,synthetic,medium,,football club logo on the case
+SY-080,lost,"i lost my earbuds, black, in a small round case",Headphones / Earbuds,Student services,2026-11-21,Black,en,synthetic,medium,Soundcore,one earbud doesn't charge well
+SY-080,found,Kam gjetur kufje te zeza ne nje kuti te rrumbullaket,Headphones / Earbuds,Student services,2026-11-23,Black,sq,synthetic,medium,,
+SY-081,lost,"e humba kuleten diku, nuk e di ku, ndoshta ne kafiteri",Wallet,Cafeteria,2026-11-02,Black,sq,synthetic,hard,Zara,Ka dy kartela bankare dhe nje fature
+SY-081,found,I found a wallet,Wallet,Hallway / Stairs,2026-11-07,Black,en,synthetic,hard,,bank cards inside
+SY-082,lost,"lost my phone yesterday, I think in class but not sure which one",Phone,Other,2026-11-03,Black,en,synthetic,hard,Samsung,the back glass is cracked
+SY-082,found,Kam gjetur nje telefon,Phone,Classroom / Lecture hall 2.09,2026-11-06,Gray,sq,synthetic,hard,,pjesa mbrapa e thyer
+SY-083,lost,"Mka hup ni karikues, nuk e di ku sakt",Charger / Cable,Other,2026-11-03,White,sq,synthetic,hard,,Ka nje shkronje M te shkruar me marker
+SY-083,found,found a white charger on a windowsill,Charger / Cable,Hallway / Stairs,2026-11-09,White,en,synthetic,hard,,letter written on it
+SY-084,lost,"I lost my keys, normal house keys",Keys,Hallway / Stairs,2026-11-04,Silver,en,synthetic,hard,,"one key is bigger, for the main door of the building"
+SY-084,found,Gjeta celesa ne oborr,Keys,Outside area,2026-11-10,Silver,sq,synthetic,hard,,
+SY-085,lost,"lost my headphones somewhere on campus, wireless",Headphones / Earbuds,Other,2026-11-04,Blue,en,synthetic,hard,JBL,the headband has a crack fixed with glue
+SY-085,found,Kam gjetur kufje me rrip koke ne biblioteke,Headphones / Earbuds,Library,2026-11-11,Black,sq,synthetic,hard,,rripi i ngjitur me ngjites
+SY-086,lost,E kam humbur canten time te shpines,Bag / Backpack,Classroom / Lecture hall 2.12,2026-11-05,Black,sq,synthetic,hard,,Ka nje fletore me emrin tim dhe nje banane
+SY-086,found,"found a bag in the cafeteria, someone left it",Bag / Backpack,Cafeteria,2026-11-08,Black,en,synthetic,hard,,notebook and food inside
+SY-087,lost,"lost my jacket, its kind of dark green or khaki",Jacket / Clothing,Library,2026-11-05,Green,en,synthetic,hard,,one button is missing
+SY-087,found,Gjeta nje xhakete kafe te mbyllet ne klasen 2.15,Jacket / Clothing,Classroom / Lecture hall 2.15,2026-11-12,Brown,sq,synthetic,hard,,i mungon nje kopse
+SY-088,lost,kam humbur syzet,Glasses,Classroom / Lecture hall,2026-11-06,Black,sq,synthetic,hard,,Ne nje krah ka nje ngjites te vogel transparent
+SY-088,found,found glasses near the stairs to the third floor,Glasses,Hallway / Stairs,2026-11-09,Black,en,synthetic,hard,,
+SY-089,lost,"Lost a card, my student id, maybe outside",Student ID / Card,Outside area,2026-11-06,White,en,synthetic,hard,,"the photo on it is very old, from high school"
+SY-089,found,Gjeta nje kulete te vogel per kartela me nje kartele te SEEU,Wallet,Parking,2026-11-13,Blue,sq,synthetic,hard,,kartela e studentit brenda
+SY-090,lost,i lost my bottle,Water bottle,Computer lab 2.04,2026-11-09,Silver,en,synthetic,hard,,there is a sticker of a mountain
+SY-090,found,Gjeta nje termos metalik ne korridorin e katit 2,Water bottle,Hallway / Stairs,2026-11-14,Gray,sq,synthetic,hard,,stiker me mal
+SY-091,lost,"mka hup telefoni, e kom pas ne xhep edhe sun e gjej",Phone,Other,2026-11-09,Blue,sq,synthetic,hard,Apple,Ekrani ka nje mbrojtese te plasur
+SY-091,found,"I found an iPhone in the parking lot, no case",Phone,Parking,2026-11-12,Blue,en,synthetic,hard,Apple,screen protector is cracked
+SY-092,lost,I lost a cable,Charger / Cable,Computer lab 1.16,2026-11-10,Black,en,synthetic,hard,,"it is an HDMI cable, not for charging"
+SY-092,found,Gjeta nje kabell te zi ne labin 1.17,Charger / Cable,Computer lab 1.17,2026-11-17,Black,sq,synthetic,hard,,kabell HDMI
+SY-093,lost,E humba oren qe ma kishte dhuruar babai,Jewelry / Watch,Hallway / Stairs,2026-11-10,Silver,sq,synthetic,hard,Seiko,Xhami ka nje gervishtje te vogel tek ora 3
+SY-093,found,found a watch in the boys toilet,Jewelry / Watch,Hallway / Stairs,2026-11-15,Silver,en,synthetic,hard,,glass is scratched
+SY-094,lost,lost my umbrella,Umbrella,Classroom / Lecture hall 2.07,2026-11-11,Black,en,synthetic,hard,,handle is shaped like a duck
+SY-094,found,Kam gjetur nje ombrelle,Umbrella,Classroom / Lecture hall 2.13,2026-11-18,Black,sq,synthetic,hard,,doreza ka forme te nje kafshe
+SY-095,lost,"kam humbur leptopin, besoj ne nje nga klasat e katit te dyte",Laptop,Other,2026-11-11,Silver,sq,synthetic,hard,Asus,Ka nje gervishtje te gjate ne kapak
+SY-095,found,"found a laptop, silver, someone forgot it after exam",Laptop,Classroom / Lecture hall 2.10,2026-11-13,Gray,en,synthetic,hard,,long scratch on the lid
+SY-096,lost,I lost a bag,Bag / Backpack,Student services,2026-11-12,Brown,en,synthetic,hard,,there are documents for scholarship inside
+SY-096,found,Gjeta nje cante kafe me dokumente ne kafiteri,Bag / Backpack,Cafeteria,2026-11-19,Brown,sq,synthetic,hard,,dokumente ne nje dosje
+SY-097,lost,"Me ka humbur nje gjerdan, eshte i vogel",Jewelry / Watch,Library,2026-11-12,Gold,sq,synthetic,hard,,Ka nje gur te kalter ne mes
+SY-097,found,found a necklace on the balcony,Jewelry / Watch,Library,2026-11-20,Gold,en,synthetic,hard,,blue stone
+SY-098,lost,lost my airpods i think,Headphones / Earbuds,Other,2026-11-13,White,en,synthetic,hard,Apple,"only the right one is in the case, left is at home"
+SY-098,found,Gjeta nje kuti per kufje te bardhe me nje kufje brenda,Headphones / Earbuds,Classroom / Lecture hall 2.08,2026-11-17,White,sq,synthetic,hard,,vetem nje kufje
+SY-099,lost,Kam humbur celesat e makines dhe te shtepise bashke,Keys,Parking,2026-11-13,Black,sq,synthetic,hard,Toyota,Ka nje varese me numer telefoni
+SY-099,found,"found keys with a car key, near the main entrance",Keys,Hallway / Stairs,2026-11-21,Black,en,synthetic,hard,,there is a phone number on the tag
+SY-100,lost,"i lost my sweater, it was cold so i took it off",Jacket / Clothing,Classroom / Lecture hall 2.06,2026-11-16,Red,en,synthetic,hard,,"wool, with a reindeer pattern"
+SY-100,found,Gjeta nje bluze leshi te kuqe me figura,Jacket / Clothing,Library,2026-11-23,Burgundy,sq,synthetic,hard,,ka figura dreri
+SY-101,lost,E humba kartelen e bankes,Student ID / Card,Cafeteria,2026-11-16,Green,sq,synthetic,hard,Stopanska,Kartela ka emrin tim te shkruar me germa te medha
+SY-101,found,found a green card on the floor,Student ID / Card,Hallway / Stairs,2026-11-18,Green,en,synthetic,hard,,
+SY-102,lost,"lost my charger and the phone cable, both in a small pouch",Charger / Cable,Library,2026-11-17,Gray,en,synthetic,hard,,the pouch has a zipper broken
+SY-102,found,Gjeta nje qese te vogel gri,Other,Library,2026-11-24,Gray,sq,synthetic,hard,,ka karikues brenda
+SY-103,lost,"Mka hup kuleta, ngjyr e zez a kaltert e erret",Wallet,Other,2026-11-17,Navy,sq,synthetic,hard,,Ka nje kupon te Ramstore
+SY-103,found,"I found a dark wallet in class 2.14, empty except some receipts",Wallet,Classroom / Lecture hall 2.14,2026-11-26,Black,en,synthetic,hard,,receipts from a supermarket
+SY-104,lost,i lost my glasses case with glasses inside,Glasses,Computer lab 1.17,2026-11-18,Red,en,synthetic,hard,,"case is red, glasses have blue frame"
+SY-104,found,Kam gjetur nje kuti te kuqe,Other,Computer lab 1.16,2026-11-20,Red,sq,synthetic,hard,,ka syze brenda
+SY-105,lost,"lost phone, please help",Phone,Hallway / Stairs,2026-11-19,White,en,synthetic,hard,Google,"it is a Pixel, case has a crack at the bottom"
+SY-105,found,Gjeta telefon te bardhe ne shkallet anesore,Phone,Hallway / Stairs,2026-11-25,White,sq,synthetic,hard,,
+SY-106,lost,Kam humbur nje shishe uji,Water bottle,Cafeteria,2026-11-19,Black,sq,synthetic,hard,,Ka emrin Arta me shkronja te bardha
+SY-106,found,found a black bottle with a name on it,Water bottle,Classroom / Lecture hall 2.05,2026-11-24,Black,en,synthetic,hard,,a name in white letters
+SY-107,lost,lost my keys somewhere between parking and the library,Keys,Other,2026-11-20,Red,en,synthetic,hard,,keychain is a small red shoe
+SY-107,found,Kam gjetur disa celesa me nje varese te kuqe,Keys,Library,2026-11-27,Red,sq,synthetic,hard,,
+SY-108,lost,"E humba jaknen, ishte ne karrige",Jacket / Clothing,Cafeteria,2026-11-20,Black,sq,synthetic,hard,,Ne xhep te brendshem ka nje stilolaps te kuq
+SY-108,found,found a black jacket,Jacket / Clothing,Student services,2026-11-28,Black,en,synthetic,hard,,a pen in the inside pocket
+SY-109,lost,i lost my tablet in the bus or at school,Laptop,Other,2026-11-23,Pink,en,synthetic,hard,Samsung,there is a sticker of a strawberry
+SY-109,found,Gjeta nje tablet ne klasen 2.11,Laptop,Classroom / Lecture hall 2.11,2026-11-26,Pink,sq,synthetic,hard,,ka nje stiker fruti
+SY-110,lost,Kam humbur nje unaze,Jewelry / Watch,Hallway / Stairs,2026-11-23,Silver,sq,synthetic,hard,,Unaza ka nje gur te vogel te bardhe
+SY-110,found,found a ring in the girls toilet next to the sink,Jewelry / Watch,Hallway / Stairs,2026-11-27,Silver,en,synthetic,hard,,small white stone
+SY-111,lost,lost umbrella in the rain outside,Umbrella,Outside area,2026-11-24,Yellow,en,synthetic,hard,,it says Ohrid on it
+SY-111,found,Gjeta nje ombrelle te verdhe tek hyrja kryesore,Umbrella,Hallway / Stairs,2026-11-27,Yellow,sq,synthetic,hard,,ka nje shkrim
+SY-112,lost,Me ka hup canta e laptopit,Bag / Backpack,Computer lab 2.04,2026-11-24,Gray,sq,synthetic,hard,Targus,Brenda ka nje karikues dhe kartelen e bibliotekes
+SY-112,found,"found a grey bag with a charger in it, library",Bag / Backpack,Library,2026-11-28,Gray,en,synthetic,hard,,a charger and a card inside
+SY-113,lost,Изгубив црн паричник во ходникот на вториот кат,Wallet,Hallway / Stairs,2026-11-05,Black,mk,synthetic,medium,,Внатре има студентска картичка
+SY-113,found,Gjeta nje kulete te zeze ne korridorin e katit 2,Wallet,Hallway / Stairs,2026-11-06,Black,sq,synthetic,medium,,ka kartele studenti
+SY-114,lost,"Ги изгубив клучевите од станот, имаат зелен привезок",Keys,Library,2026-11-07,Green,mk,synthetic,medium,,Привезокот е во форма на лист
+SY-114,found,found keys with a green keychain in the library,Keys,Library,2026-11-08,Green,en,synthetic,medium,,
+SY-115,lost,Го изгубив телефонот Samsung во училницата 2.08,Phone,Classroom / Lecture hall 2.08,2026-11-10,Black,mk,synthetic,easy,Samsung,Има налепница на камерата
+SY-115,found,Gjeta telefon Samsung te zi ne klasen 2.08,Phone,Classroom / Lecture hall 2.08,2026-11-10,Black,sq,synthetic,easy,Samsung,
+SY-116,lost,Izgubiv slusalki beli vo kafeterijata,Headphones / Earbuds,Cafeteria,2026-11-12,White,mk,synthetic,medium,,Kutijata ima crven pecat
+SY-116,found,found white earbuds in the cafeteria,Headphones / Earbuds,Cafeteria,2026-11-13,White,en,synthetic,medium,,red stamp on the case
+SY-117,lost,"Изгубив чадор, сив, на паркингот",Umbrella,Parking,2026-11-14,Gray,mk,synthetic,hard,,Рачката е скршена
+SY-117,found,Kam gjetur nje ombrelle,Umbrella,Outside area,2026-11-19,Gray,sq,synthetic,hard,,
+SY-118,lost,Го изгубив лаптопот HP во лабораторијата 1.16,Laptop,Computer lab 1.16,2026-11-17,Silver,mk,synthetic,easy,HP,Има налепница со мачка
+SY-118,found,Found a silver HP laptop in lab 1.16,Laptop,Computer lab 1.16,2026-11-17,Silver,en,synthetic,easy,HP,cat sticker
+SY-119,lost,Izgubiv jakna sina vo amfiteatarot,Jacket / Clothing,Classroom / Lecture hall,2026-11-20,Blue,mk,synthetic,medium,Adidas,Vo dzebot ima kluc od ormarce
+SY-119,found,Gjeta nje xhakete blu Adidas ne amfiteater,Jacket / Clothing,Classroom / Lecture hall,2026-11-21,Blue,sq,synthetic,medium,Adidas,
+SY-120,lost,Изгубив шише за вода,Water bottle,Other,2026-11-22,White,mk,synthetic,hard,,Има име напишано со маркер
+SY-120,found,found a white water bottle with a name written on it,Water bottle,Classroom / Lecture hall 2.16,2026-11-26,White,en,synthetic,hard,,
+,found,Gjeta nje kulete te zeze ne kafiteri,Wallet,Cafeteria,2026-11-02,Black,sq,synthetic,near-miss,,vetem disa monedha
+,found,found a black samsung phone in the library,Phone,Library,2026-11-03,Black,en,synthetic,near-miss,Samsung,no case
+,found,Gjeta celesa te shtepise me varese te kuqe ne korridor,Keys,Hallway / Stairs,2026-11-04,Silver,sq,synthetic,near-miss,,
+,found,found a black backpack in class 2.07,Bag / Backpack,Classroom / Lecture hall 2.07,2026-11-03,Black,en,synthetic,near-miss,,gym clothes inside
+,found,Gjeta nje iphone me kapak te zi ne 2.06,Phone,Classroom / Lecture hall 2.06,2026-11-03,Black,sq,synthetic,near-miss,Apple,
+,found,found white earbuds in the library,Headphones / Earbuds,Library,2026-11-04,White,en,synthetic,near-miss,,one is missing
+,found,Gjeta nje karikues te zi Lenovo ne 2.06,Charger / Cable,Classroom / Lecture hall 2.06,2026-11-09,Black,sq,synthetic,near-miss,Lenovo,
+,found,found black glasses on a table in the lecture hall,Glasses,Classroom / Lecture hall,2026-11-10,Black,en,synthetic,near-miss,,
+,found,found a brown wallet at the cafeteria,Wallet,Cafeteria,2026-11-05,Brown,en,synthetic,near-miss,,only a coffee loyalty card
+,found,Gjeta nje ombrelle te zeze ne hyrje,Umbrella,Hallway / Stairs,2026-11-07,Black,sq,synthetic,near-miss,,
+,found,found a grey laptop Dell in lab 1.16,Laptop,Computer lab 1.16,2026-11-06,Gray,en,synthetic,near-miss,Dell,no scratches
+,found,Gjeta nje xhakete te zeze ne 2.10,Jacket / Clothing,Classroom / Lecture hall 2.10,2026-11-11,Black,sq,synthetic,near-miss,,
+,found,found a white phone charger in the library,Charger / Cable,Library,2026-11-13,White,en,synthetic,near-miss,,
+,found,Gjeta nje kulete te zeze ne 2.06,Wallet,Classroom / Lecture hall 2.06,2026-11-14,Black,sq,synthetic,near-miss,,ka nje kartele bankare
+,found,found black JBL headphones in the library,Headphones / Earbuds,Library,2026-11-04,Black,en,synthetic,near-miss,JBL,
+,found,found a white SEEU id card in the cafeteria,Student ID / Card,Cafeteria,2026-11-07,White,en,synthetic,near-miss,,
+,found,Gjeta nje shishe uji te kalter ne biblioteke,Water bottle,Library,2026-11-09,Blue,sq,synthetic,near-miss,,
+,found,found silver keys with 3 keys near stairs,Keys,Hallway / Stairs,2026-11-12,Silver,en,synthetic,near-miss,,
+,found,Gjeta nje ore te zeze ne labin 1.17,Jewelry / Watch,Computer lab 1.17,2026-11-11,Black,sq,synthetic,near-miss,,
+,found,found a grey hoodie in class 2.15,Jacket / Clothing,Classroom / Lecture hall 2.15,2026-11-11,Gray,en,synthetic,near-miss,,
+,lost,Kam humbur nje cante te gjelber ne biblioteke,Bag / Backpack,Library,2026-11-08,Green,sq,synthetic,unmatched,,Ka nje liber anglishteje brenda
+,lost,lost my blue Nike cap in class 2.12,Jacket / Clothing,Classroom / Lecture hall 2.12,2026-11-09,Blue,en,synthetic,unmatched,Nike,sweat stain inside
+,lost,E humba telefonin Nokia te vjeter,Phone,Parking,2026-11-10,Black,sq,synthetic,unmatched,Nokia,Ka nje kartele SIM te Telekomit
+,lost,i lost my silver bracelet,Jewelry / Watch,Cafeteria,2026-11-12,Silver,en,synthetic,unmatched,,has my name engraved
+,lost,Mka hup kartela e studentit,Student ID / Card,Hallway / Stairs,2026-11-13,White,sq,synthetic,unmatched,,Foto me floke te gjate
+,lost,lost my red umbrella,Umbrella,Outside area,2026-11-15,Red,en,synthetic,unmatched,,tag with my initials
+,lost,Kam humbur kufjet Sony te bardha,Headphones / Earbuds,Classroom / Lecture hall 2.09,2026-11-16,White,sq,synthetic,unmatched,Sony,Ana e djathte nuk punon
+,lost,lost my charger cable usb c,Charger / Cable,Computer lab 2.04,2026-11-18,Black,en,synthetic,unmatched,,fraying near the end
+,lost,E humba shallin e zi,Jacket / Clothing,Library,2026-11-19,Black,sq,synthetic,unmatched,,Ka erë parfumi
+,lost,i lost my black wallet near the parking,Wallet,Parking,2026-11-20,Black,en,synthetic,unmatched,,driving license inside
+,lost,Kam humbur syzet e diellit,Glasses,Outside area,2026-11-21,Brown,sq,synthetic,unmatched,Ray-Ban,Krahu i majte eshte i lirshem
+,lost,lost a pink water bottle in 2.13,Water bottle,Classroom / Lecture hall 2.13,2026-11-23,Pink,en,synthetic,unmatched,,sticker of a cat
+,lost,Me ka hup laptopi Acer,Laptop,Classroom / Lecture hall 2.10,2026-11-24,Black,sq,synthetic,unmatched,Acer,Tastiera ka drita te kuqe
+,lost,lost keys with a guitar pick keychain,Keys,Library,2026-11-25,Silver,en,synthetic,unmatched,,pick is orange
+,lost,E kam humbur oren Apple Watch,Jewelry / Watch,Computer lab 1.16,2026-11-26,Black,sq,synthetic,unmatched,Apple,Rripi eshte sportiv i zi
+SY-121,lost,"Kam humbur canten e shpines, eshte gri me nje xhep perpara",Bag / Backpack,Classroom / Lecture hall 2.09,2026-11-03,Gray,sq,synthetic,medium,,Ne xhepin perpara ka nje karikues
+SY-121,found,Gjeta nje cante shpine gri ne korridorin e katit 2,Bag / Backpack,Hallway / Stairs,2026-11-05,Gray,sq,synthetic,medium,,ka karikues ne xhep
+SY-122,lost,"I lost my phone, it's an older iPhone with a purple case",Phone,Cafeteria,2026-11-04,Purple,en,synthetic,medium,Apple,the volume button is broken
+SY-122,found,found a phone with a violet cover near the coffee machine,Phone,Cafeteria,2026-11-06,Purple,en,synthetic,medium,,one button doesn't work
+SY-123,lost,"Mka hup portofoli, eshte i vogel me nje kopse",Wallet,Library,2026-11-04,Brown,sq,synthetic,medium,,Ka nje kartele te bibliotekes se qytetit
+SY-123,found,Gjeta nje kulete te vogel kafe me kopse ne sallen e bibliotekes,Wallet,Library,2026-11-07,Brown,sq,synthetic,medium,,ka nje kartele biblioteke
+SY-124,lost,"lost my earbuds case, black, the buds are inside",Headphones / Earbuds,Classroom / Lecture hall 2.13,2026-11-05,Black,en,synthetic,medium,Samsung,there is a scratch shaped like an X
+SY-124,found,found a small black case with earphones in 2.14,Headphones / Earbuds,Classroom / Lecture hall 2.14,2026-11-06,Black,en,synthetic,medium,,a scratch on the lid
+SY-125,lost,"Kam humbur celsat e motorrit, kane nje varese metalike",Keys,Parking,2026-11-06,Silver,sq,synthetic,medium,Yamaha,Varesja ka formen e nje kaske
+SY-125,found,Gjeta nje celes me varese metali prane hyrjes,Keys,Outside area,2026-11-07,Silver,sq,synthetic,medium,,varese ne forme kaske
+SY-126,lost,"i lost a laptop charger, the cable is white and long",Charger / Cable,Computer lab 1.16,2026-11-06,White,en,synthetic,medium,Apple,the magsafe tip is a bit burned
+SY-126,found,found a white laptop power adapter in the lab next to 1.16,Charger / Cable,Computer lab 1.17,2026-11-08,White,en,synthetic,medium,,
+SY-127,lost,E humba xhaketen e xhinsit ne kafiteri,Jacket / Clothing,Cafeteria,2026-11-09,Blue,sq,synthetic,medium,Levi's,Ne krah ka nje arne
+SY-127,found,Kam gjetur nje xhakete xhinsi ne karrige ne kafiteri,Jacket / Clothing,Cafeteria,2026-11-10,Blue,sq,synthetic,medium,,ka nje arne
+SY-128,lost,"lost my reading glasses, they're in a soft grey pouch",Glasses,Classroom / Lecture hall,2026-11-09,Gray,en,synthetic,medium,,one nose pad is missing
+SY-128,found,found glasses in a cloth bag on a seat in the amphitheatre,Glasses,Classroom / Lecture hall,2026-11-11,Gray,en,synthetic,medium,,
+SY-129,lost,"Me ka hup termosi, eshte i zi me kapak te kuq",Water bottle,Classroom / Lecture hall 2.06,2026-11-10,Black,sq,synthetic,medium,,Ka nje ngjites te nje ylli
+SY-129,found,Gjeta nje shishe te zeze me kapak te kuq ne klasen 2.07,Water bottle,Classroom / Lecture hall 2.07,2026-11-11,Black,sq,synthetic,medium,,
+SY-130,lost,"I lost my ID, the SEEU card with a blue lanyard",Student ID / Card,Hallway / Stairs,2026-11-10,Blue,en,synthetic,medium,,there is a library sticker on the back
+SY-130,found,found a student card on a blue strap near the elevator,Student ID / Card,Hallway / Stairs,2026-11-12,Blue,en,synthetic,medium,,sticker on the back
+SY-131,lost,Kam humbur nje cante te vogel me laps dhe stilolapsa,Other,Classroom / Lecture hall 2.11,2026-11-11,Green,sq,synthetic,medium,,Ka nje gome ne forme dardhe
+SY-131,found,Gjeta nje kuti lapsash te gjelber ne 2.12,Other,Classroom / Lecture hall 2.12,2026-11-12,Green,sq,synthetic,medium,,
+SY-132,lost,"i lost my smartwatch, the strap is pink silicone",Jewelry / Watch,Library,2026-11-12,Pink,en,synthetic,medium,Xiaomi,the screen has a crack in the corner
+SY-132,found,found a fitness band pink in the library,Jewelry / Watch,Library,2026-11-14,Pink,en,synthetic,medium,,cracked screen
+SY-133,lost,E humba ombrellen time te madhe me vija,Umbrella,Cafeteria,2026-11-13,Blue,sq,synthetic,medium,,Ka emrin e nje hoteli te shkruar
+SY-133,found,Gjeta nje ombrelle te madhe me vija te bardha dhe blu,Umbrella,Hallway / Stairs,2026-11-14,Blue,sq,synthetic,medium,,ka nje shkrim
+SY-134,lost,"lost my tablet case with the tablet inside, brown leather",Laptop,Student services,2026-11-16,Brown,en,synthetic,medium,Lenovo,tablet has a crack in the camera glass
+SY-134,found,found a tablet in a brown cover at student services,Laptop,Student services,2026-11-17,Brown,en,synthetic,medium,,
+SY-135,lost,"Kam humbur unazen time, eshte e arte e holle",Jewelry / Watch,Computer lab 2.04,2026-11-17,Gold,sq,synthetic,medium,,Brenda ka te gdhendur nje emer
+SY-135,found,Gjeta nje unaze te holle ari afer tastieres ne labin 2.04,Jewelry / Watch,Computer lab 2.04,2026-11-19,Gold,sq,synthetic,medium,,ka shkrim brenda
+SY-136,lost,"i lost my keys, there's a small Eiffel tower on them",Keys,Classroom / Lecture hall 2.15,2026-11-18,Silver,en,synthetic,medium,,one key has a green rubber cover
+SY-136,found,found keys with a tower keyring in 2.16,Keys,Classroom / Lecture hall 2.16,2026-11-19,Silver,en,synthetic,medium,,a rubber cover on a key
+SY-137,lost,Me ka hup kabelli i karikimit me mbeshtjelles te thurur,Charger / Cable,Library,2026-11-19,Red,sq,synthetic,medium,,Fundi eshte i lidhur me shirit
+SY-137,found,Gjeta nje kabell te kuq te thurur ne prize ne biblioteke,Charger / Cable,Library,2026-11-21,Red,sq,synthetic,medium,,
+SY-138,lost,I lost a black beanie with a white logo,Jacket / Clothing,Outside area,2026-11-20,Black,en,synthetic,medium,Adidas,there is a small hole on the top
+SY-138,found,found a black winter hat outside the main entrance,Jacket / Clothing,Outside area,2026-11-21,Black,en,synthetic,medium,,
+SY-139,lost,E humba canten e dores te zeze me zinxhir te arte,Bag / Backpack,Classroom / Lecture hall,2026-11-23,Black,sq,synthetic,medium,Guess,Brenda ka nje pasqyre te vogel
+SY-139,found,Gjeta nje cante te zeze me zinxhir ne amfiteater,Bag / Backpack,Classroom / Lecture hall,2026-11-24,Black,sq,synthetic,medium,,ka nje pasqyre brenda
+SY-140,lost,"lost my phone, a green Motorola, in class 2.05",Phone,Classroom / Lecture hall 2.05,2026-11-24,Green,en,synthetic,medium,Motorola,the lock screen shows a sunset
+SY-140,found,found a green android phone on the floor in 2.06,Phone,Classroom / Lecture hall 2.06,2026-11-25,Green,en,synthetic,medium,,
+SY-141,lost,"Kam humbur dicka, kuleten mendoj",Wallet,Other,2026-11-03,Blue,sq,synthetic,hard,,Ka nje fature te farmacise
+SY-141,found,Gjeta nje kulete,Wallet,Student services,2026-11-10,Navy,sq,synthetic,hard,,
+SY-142,lost,i lost my phone,Phone,Other,2026-11-04,Black,en,synthetic,hard,OnePlus,there is a crack across the camera
+SY-142,found,found a phone in the toilet,Phone,Hallway / Stairs,2026-11-09,Gray,en,synthetic,hard,,camera glass is cracked
+SY-143,lost,Mka hup ni cante,Bag / Backpack,Cafeteria,2026-11-05,Black,sq,synthetic,hard,,Ka nje kemishe sportive dhe atlete
+SY-143,found,Kam gjetur nje cante me rroba sportive,Bag / Backpack,Outside area,2026-11-12,Black,sq,synthetic,hard,,
+SY-144,lost,lost my headphones,Headphones / Earbuds,Classroom / Lecture hall 2.08,2026-11-06,White,en,synthetic,hard,,the cable has a knot that I can't untie
+SY-144,found,found earphones with a cable,Headphones / Earbuds,Library,2026-11-13,White,en,synthetic,hard,,
+SY-145,lost,Kam humbur celsat diku,Keys,Other,2026-11-09,Black,sq,synthetic,hard,,Varesja eshte nje kapese hapese shishe
+SY-145,found,Gjeta celsa ne shkallet anesore,Keys,Hallway / Stairs,2026-11-16,Silver,sq,synthetic,hard,,ka nje hapese shishesh
+SY-146,lost,"lost something, a charger",Charger / Cable,Other,2026-11-10,Black,en,synthetic,hard,,it is a 65W adapter with a blue light
+SY-146,found,found an adapter with a small blue light,Charger / Cable,Classroom / Lecture hall 2.15,2026-11-14,Black,en,synthetic,hard,,
+SY-147,lost,E humba xhaketen,Jacket / Clothing,Classroom / Lecture hall 2.10,2026-11-10,Gray,sq,synthetic,hard,,Ka nje bilete kinemaje ne xhep
+SY-147,found,Gjeta nje xhakete ne nje karrige,Jacket / Clothing,Cafeteria,2026-11-18,Black,sq,synthetic,hard,,dicka ne xhep
+SY-148,lost,"I lost my glasses, I can't see well without them",Glasses,Hallway / Stairs,2026-11-11,Brown,en,synthetic,hard,,the left arm is taped
+SY-148,found,found glasses,Glasses,Library,2026-11-17,Brown,en,synthetic,hard,,tape on one side
+SY-149,lost,Me ka humbur shishja,Water bottle,Library,2026-11-12,Green,sq,synthetic,hard,,Ka nje ngjites me nje breshke
+SY-149,found,Gjeta nje shishe uji me ngjites,Water bottle,Classroom / Lecture hall 2.04,2026-11-19,Green,sq,synthetic,hard,,ngjites me kafshe
+SY-150,lost,i lost my card,Student ID / Card,Cafeteria,2026-11-13,White,en,synthetic,hard,,"it is my dorm access card, not the student card"
+SY-150,found,found a white card without a name,Student ID / Card,Outside area,2026-11-20,White,en,synthetic,hard,,
+SY-151,lost,Kam humbur nje ore,Jewelry / Watch,Classroom / Lecture hall 2.12,2026-11-16,Black,sq,synthetic,hard,Casio,Ora shkon 5 minuta para
+SY-151,found,Gjeta nje ore dore,Jewelry / Watch,Hallway / Stairs,2026-11-21,Black,sq,synthetic,hard,,
+SY-152,lost,lost my umbrella yesterday when it rained,Umbrella,Other,2026-11-17,Green,en,synthetic,hard,,the handle has teeth marks from my dog
+SY-152,found,found an umbrella in the lecture hall,Umbrella,Classroom / Lecture hall,2026-11-24,Green,en,synthetic,hard,,handle is chewed
+SY-153,lost,E humba laptopin,Laptop,Other,2026-11-17,Gray,sq,synthetic,hard,HP,Ka nje ngjites te nje ekipi basketbolli
+SY-153,found,Kam gjetur nje laptop te harruar ne nje klase,Laptop,Classroom / Lecture hall 2.11,2026-11-20,Silver,sq,synthetic,hard,,ka ngjites sportiv
+SY-154,lost,lost a bag with my gym stuff,Bag / Backpack,Parking,2026-11-18,Blue,en,synthetic,hard,,there's a pink towel inside
+SY-154,found,found a sports bag,Bag / Backpack,Outside area,2026-11-26,Navy,en,synthetic,hard,,towel inside
+SY-155,lost,Me ka hup telefoni ne mes te dites,Phone,Other,2026-11-19,White,sq,synthetic,hard,,Ka nje unaze mbajtese ne kapak
+SY-155,found,Gjeta nje telefon te bardhe,Phone,Computer lab 1.16,2026-11-23,White,sq,synthetic,hard,,
+SY-156,lost,i lost my necklace,Jewelry / Watch,Other,2026-11-20,Silver,en,synthetic,hard,,the pendant is a small moon
+SY-156,found,found a chain on the stairs,Jewelry / Watch,Hallway / Stairs,2026-11-27,Silver,en,synthetic,hard,,moon pendant
+SY-157,lost,Kam humbur nje kabell,Charger / Cable,Classroom / Lecture hall 2.09,2026-11-23,White,sq,synthetic,hard,,"Eshte kabell per ore smart, magnetik"
+SY-157,found,Gjeta nje karikues te vogel magnetik,Charger / Cable,Library,2026-11-26,White,sq,synthetic,hard,,
+SY-158,lost,lost my scarf,Jacket / Clothing,Cafeteria,2026-11-23,Red,en,synthetic,hard,,it has small black dots
+SY-158,found,found a scarf on a chair,Jacket / Clothing,Student services,2026-11-28,Burgundy,en,synthetic,hard,,
+SY-159,lost,E humba kartelen,Student ID / Card,Hallway / Stairs,2026-11-24,Blue,sq,synthetic,hard,,Eshte kartela e autobusit e qytetit
+SY-159,found,Gjeta nje kartele te kalter ne toke,Student ID / Card,Outside area,2026-11-27,Blue,sq,synthetic,hard,,
+SY-160,lost,"i lost my thing for the laptop, the mouse",Other,Computer lab 2.04,2026-11-25,Black,en,synthetic,hard,Logitech,the scroll wheel is loose
+SY-160,found,found a wireless mouse,Other,Computer lab 1.17,2026-11-28,Black,en,synthetic,hard,,
+SY-161,lost,Изгубив црн паричник од кожа во училница 2.10,Wallet,Classroom / Lecture hall 2.10,2026-11-03,Black,mk,synthetic,easy,,Внатре има лична карта и 1000 денари
+SY-161,found,Најдов црн кожен паричник во 2.10 под клупа,Wallet,Classroom / Lecture hall 2.10,2026-11-03,Black,mk,synthetic,easy,,има пари внатре
+SY-162,lost,"Go izgubiv telefonot, iPhone 13 so crna maska",Phone,Library,2026-11-04,Black,mk,synthetic,easy,Apple,Na ekranot ima slika od moreto
+SY-162,found,Најдов iPhone со црна маска во библиотеката,Phone,Library,2026-11-04,Black,mk,synthetic,easy,Apple,слика од море на екранот
+SY-163,lost,"Ги изгубив клучевите од колата, Golf, со црвен привезок",Keys,Parking,2026-11-05,Silver,mk,synthetic,easy,Volkswagen,Привезокот е од Вардар
+SY-163,found,Najdov klucevi od kola so crven privezok na parkingot,Keys,Parking,2026-11-05,Silver,mk,synthetic,easy,Volkswagen,
+SY-164,lost,"Izgubiv slusalki, beli AirPods, vo kafeterija",Headphones / Earbuds,Cafeteria,2026-11-06,White,mk,synthetic,easy,Apple,Kutijata ima zelena maska
+SY-164,found,Gjeta AirPods te bardha me kapak te gjelber ne kafiteri,Headphones / Earbuds,Cafeteria,2026-11-06,White,sq,synthetic,easy,Apple,kapak jeshil
+SY-165,lost,Изгубив лаптоп Lenovo во лабораторија 1.17,Laptop,Computer lab 1.17,2026-11-07,Black,mk,synthetic,easy,Lenovo,Има налепница од Linux пингвин
+SY-165,found,Gjeta nje laptop Lenovo te zi ne labin 1.17,Laptop,Computer lab 1.17,2026-11-07,Black,sq,synthetic,easy,Lenovo,ka nje stiker pinguini
+SY-166,lost,"Izgubiv sise za voda, roza Stanley, vo 2.07",Water bottle,Classroom / Lecture hall 2.07,2026-11-09,Pink,mk,synthetic,easy,Stanley,Ima izgrebotina na dnoto
+SY-166,found,found a pink Stanley bottle in class 2.07,Water bottle,Classroom / Lecture hall 2.07,2026-11-09,Pink,en,synthetic,easy,Stanley,
+SY-167,lost,Го изгубив студентскиот индекс и картичката на СЕЕУ,Student ID / Card,Student services,2026-11-10,White,mk,synthetic,easy,,Сликата е со долга коса
+SY-167,found,Најдов студентска картичка од СЕЕУ кај студентски служби,Student ID / Card,Student services,2026-11-10,White,mk,synthetic,easy,,
+SY-168,lost,Izgubiv sina jakna Nike so kapuljaca vo amfiteatarot,Jacket / Clothing,Classroom / Lecture hall,2026-11-11,Blue,mk,synthetic,easy,Nike,Vo dzebot ima karta za avtobus
+SY-168,found,Gjeta nje xhakete blu Nike me kapuc ne amfiteater,Jacket / Clothing,Classroom / Lecture hall,2026-11-11,Blue,sq,synthetic,easy,Nike,ka nje bilete ne xhep
+SY-169,lost,"Изгубив полнач за лаптоп HP, црн",Charger / Cable,Classroom / Lecture hall 2.13,2026-11-12,Black,mk,synthetic,easy,HP,Кабелот е залепен со изолир
+SY-169,found,found a black HP laptop charger in 2.13,Charger / Cable,Classroom / Lecture hall 2.13,2026-11-12,Black,en,synthetic,easy,HP,tape on the cable
+SY-170,lost,"Ги изгубив очилата за вид, црна рамка, во зелена кутија",Glasses,Library,2026-11-13,Black,mk,synthetic,easy,,Левото стакло е подебело
+SY-170,found,Kam gjetur syze me skelet te zi ne nje kuti jeshile,Glasses,Library,2026-11-13,Black,sq,synthetic,easy,,
+SY-171,lost,"Izgubiv ranec, sivo, vo hodnikot",Bag / Backpack,Hallway / Stairs,2026-11-04,Gray,mk,synthetic,medium,,Vnatre ima tetratka po matematika
+SY-171,found,Најдов сив ранец на скалите,Bag / Backpack,Hallway / Stairs,2026-11-06,Gray,mk,synthetic,medium,,тетратки внатре
+SY-172,lost,"Го изгубив телефонот, Samsung со проѕирна маска",Phone,Classroom / Lecture hall 2.05,2026-11-05,Blue,mk,synthetic,medium,Samsung,Под маската има 500 денари
+SY-172,found,Gjeta nje telefon me kapak transparent ne klasen 2.06,Phone,Classroom / Lecture hall 2.06,2026-11-07,Blue,sq,synthetic,medium,,ka para nen kapak
+SY-173,lost,Изгубив часовник со кожен ремен,Jewelry / Watch,Computer lab 2.04,2026-11-06,Brown,mk,synthetic,medium,Fossil,Од задната страна пишува датум
+SY-173,found,found a watch with a brown strap in lab 2.04,Jewelry / Watch,Computer lab 2.04,2026-11-08,Brown,en,synthetic,medium,,something engraved on the back
+SY-174,lost,"Izgubiv cador, crn, se sklopuva",Umbrella,Cafeteria,2026-11-09,Black,mk,synthetic,medium,,Edna zica e skrsena
+SY-174,found,Gjeta nje ombrelle te palosshme te zeze ne kafiteri,Umbrella,Cafeteria,2026-11-10,Black,sq,synthetic,medium,,nje tel i thyer
+SY-175,lost,"Ги изгубив клучевите од дома, три клуча на алка",Keys,Classroom / Lecture hall 2.14,2026-11-10,Silver,mk,synthetic,medium,,Еден клуч е обоен со лак за нокти
+SY-175,found,Najdov tri klucevi vo 2.15,Keys,Classroom / Lecture hall 2.15,2026-11-12,Silver,mk,synthetic,medium,,eden kluc e oboen
+SY-176,lost,"Izgubiv slusalki Sony, crni, golemi",Headphones / Earbuds,Library,2026-11-11,Black,mk,synthetic,medium,Sony,Desnata strana ima nalepnica
+SY-176,found,found big black headphones on a desk in the library hall,Headphones / Earbuds,Library,2026-11-13,Black,en,synthetic,medium,,a sticker on one side
+SY-177,lost,"Изгубив шал, беж, плетен",Jacket / Clothing,Classroom / Lecture hall 2.09,2026-11-12,Beige,mk,synthetic,medium,,"Баба ми го исплете, има црвен конец на крајот"
+SY-177,found,Gjeta nje shall bezh te thurur ne korridor,Jacket / Clothing,Hallway / Stairs,2026-11-14,Beige,sq,synthetic,medium,,ka nje fije te kuqe
+SY-178,lost,"Izgubiv paricnik, mal, crven",Wallet,Outside area,2026-11-16,Red,mk,synthetic,medium,,Ima slika od sestra mi
+SY-178,found,Kam gjetur nje kulete te vogel te kuqe jashte,Wallet,Outside area,2026-11-17,Red,sq,synthetic,medium,,ka nje foto brenda
+SY-179,lost,"Изгубив пауербанк, бел, Xiaomi",Charger / Cable,Classroom / Lecture hall,2026-11-17,White,mk,synthetic,medium,Xiaomi,Има налепница со ѕвезда
+SY-179,found,found a white power bank in the amphitheatre,Charger / Cable,Classroom / Lecture hall,2026-11-19,White,en,synthetic,medium,,star sticker
+SY-180,lost,Go izgubiv tabletot iPad vo biblioteka,Laptop,Library,2026-11-18,Gray,mk,synthetic,medium,Apple,Pozadinata e slika od kuce
+SY-180,found,Најдов таблет во сива маска во библиотеката,Laptop,Library,2026-11-20,Gray,mk,synthetic,medium,,
+SY-181,lost,"Изгубив нешто, мислам паричник",Wallet,Other,2026-11-03,Brown,mk,synthetic,hard,,Има сметка од Рамстор
+SY-181,found,I found a wallet,Wallet,Cafeteria,2026-11-10,Brown,en,synthetic,hard,,receipts inside
+SY-182,lost,Izgubiv telefon,Phone,Other,2026-11-05,Black,mk,synthetic,hard,Xiaomi,Ekranot e napuknat odozgora
+SY-182,found,Gjeta nje telefon,Phone,Parking,2026-11-11,Gray,sq,synthetic,hard,,ekrani i plasur
+SY-183,lost,Ги изгубив клучевите,Keys,Hallway / Stairs,2026-11-06,Silver,mk,synthetic,hard,,Привезокот е мала топка
+SY-183,found,Gjeta celesa ne oborr,Keys,Outside area,2026-11-13,Silver,sq,synthetic,hard,,varese ne forme topi
+SY-184,lost,Izgubiv torba,Bag / Backpack,Cafeteria,2026-11-09,Black,mk,synthetic,hard,,Vnatre ima dokumenti za stipendija
+SY-184,found,found a black bag with papers in it,Bag / Backpack,Student services,2026-11-16,Black,en,synthetic,hard,,documents in a folder
+SY-185,lost,Изгубив слушалки,Headphones / Earbuds,Other,2026-11-11,White,mk,synthetic,hard,,Само левата е во кутијата
+SY-185,found,Najdov kutija za slusalki so edna slusalka,Headphones / Earbuds,Classroom / Lecture hall 2.11,2026-11-15,White,mk,synthetic,hard,,
+SY-186,lost,"Izgubiv jakna, mislam zelena",Jacket / Clothing,Library,2026-11-13,Green,mk,synthetic,hard,,Fali edno kopce
+SY-186,found,Gjeta nje xhakete kafe te erret,Jacket / Clothing,Classroom / Lecture hall 2.16,2026-11-20,Brown,sq,synthetic,hard,,i mungon nje kopse
+SY-187,lost,Изгубив очила,Glasses,Classroom / Lecture hall,2026-11-16,Black,mk,synthetic,hard,,На едната дршка има мала налепница
+SY-187,found,found glasses on the stairs,Glasses,Hallway / Stairs,2026-11-21,Black,en,synthetic,hard,,
+SY-188,lost,Izgubiv kartica,Student ID / Card,Outside area,2026-11-18,Green,mk,synthetic,hard,Stopanska,Na karticata e napisano imeto so golemi bukvi
+SY-188,found,Kam gjetur nje kartele te gjelber,Student ID / Card,Hallway / Stairs,2026-11-22,Green,sq,synthetic,hard,,
+SY-189,lost,Изгубив шише,Water bottle,Classroom / Lecture hall 2.08,2026-11-20,Silver,mk,synthetic,hard,,Има налепница од планина
+SY-189,found,Najdov metalno sise vo hodnikot,Water bottle,Hallway / Stairs,2026-11-25,Gray,mk,synthetic,hard,,nalepnica so planina
+SY-190,lost,Izgubiv polnac,Charger / Cable,Other,2026-11-23,White,mk,synthetic,hard,,Na nego pisuva M so marker
+SY-190,found,found a white charger on a windowsill,Charger / Cable,Hallway / Stairs,2026-11-27,White,en,synthetic,hard,,a letter written on it
+,found,Најдов црн паричник во кафетеријата,Wallet,Cafeteria,2026-11-04,Black,mk,synthetic,near-miss,,само кованици
+,found,Najdov crn telefon Samsung vo biblioteka,Phone,Library,2026-11-05,Black,mk,synthetic,near-miss,Samsung,
+,found,Најдов клучеви со син привезок на паркингот,Keys,Parking,2026-11-06,Silver,mk,synthetic,near-miss,,
+,found,Najdov sivo ranec vo 2.09,Bag / Backpack,Classroom / Lecture hall 2.09,2026-11-05,Gray,mk,synthetic,near-miss,,vnatre ima obleka za teretana
+,lost,Изгубив сребрен прстен,Jewelry / Watch,Hallway / Stairs,2026-11-12,Silver,mk,synthetic,unmatched,,Има мал син камен
+,lost,Izgubiv kapa crvena,Jacket / Clothing,Outside area,2026-11-15,Red,mk,synthetic,unmatched,,Ima vezen inicijal A
+,lost,Го изгубив глувчето за компјутер,Other,Computer lab 1.16,2026-11-19,Black,mk,synthetic,unmatched,Logitech,Тркалцето е лабаво
+,lost,"Izgubiv kabel USB-C, crn",Charger / Cable,Library,2026-11-24,Black,mk,synthetic,unmatched,,Krajot e iskinat

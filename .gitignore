@@ -1,0 +1,25 @@
+# Claude / AI assistant files
+CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Future: app database, frontend build, full photo sets
+*.db
+*.sqlite
+node_modules/
+dist/
+photos/
